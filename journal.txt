@@ -3,4 +3,4 @@
 3. J'ai initialisé Git avec git init.
 4. J'ai ajouté mes informations personnelles dans la page HTML.
 5. J'ai rencontré des difficultés pour comprendre Git.
-6. Je commence à comprendre Git heuresement.
+6. Je commence à comprendre Git heureusement.
