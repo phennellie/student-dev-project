@@ -1,0 +1,5 @@
+1. J'ai créé le dossier student-dev-project.
+2. J'ai créé le fichier index.html.
+3. J'ai initialisé Git avec git init.
+4. J'ai ajouté mes informations personnelles dans la page HTML.
+5. J'ai rencontré des difficultés pour comprendre Git.
