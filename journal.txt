@@ -4,3 +4,4 @@
 4. J'ai ajouté mes informations personnelles dans la page HTML.
 5. J'ai rencontré des difficultés pour comprendre Git.
 6. Je commence à comprendre Git heureusement.
+7. Je me felicite d'etre patiente avec moi-meme. C parfait.
